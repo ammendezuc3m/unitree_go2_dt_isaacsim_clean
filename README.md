@@ -4,6 +4,12 @@ This repository contains a research-oriented digital twin demo for the **Unitree
 
 The key design principle is simple: each perception or radio module writes a **live JSON state file**, and the rest of the system consumes those JSONs. There is no central API server. This makes the system easy to debug, emulate and extend.
 
+## Related research
+
+A. Martínez Méndez, A. de la Oliva and C. J. Bernardos, [Path-Aware Fusion of Infrastructure RF Sensing and Robot Perception in a Live Robotic Digital Twin](https://doi.org/10.48550/arXiv.2611.27497), arXiv preprint, 2026.
+
+This repository documents an experimental demonstration and should not be treated as a certified industrial safety system. The related paper describes the broader research system; the code and experimental configuration here should be checked against the paper before reproducing its results.
+
 ---
 
 ## 1. What this project does
